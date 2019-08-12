@@ -42,7 +42,7 @@ watch[参数][命令]
 命令：每隔一秒高亮显示网络链接数的变化情况
 watch -n 1 -d netstat -ant
 切换终端： Ctrl+x
-退出watch：Ctrl+g
+退出watch：Ctrl+c
 
 查看内存情况
  free -m
